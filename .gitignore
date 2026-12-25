@@ -1,0 +1,19 @@
+# Sensitive information
+.env
+*.pem
+*.key
+credentials.txt
+secrets.txt
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Temporary files
+*.tmp
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
